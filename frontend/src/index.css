@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f3f7ff;
+    color: #0f172a;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.saas-bg {
+  background:
+    radial-gradient(circle at 8% 12%, rgba(99, 91, 255, 0.06), transparent 36%),
+    radial-gradient(circle at 92% 18%, rgba(168, 85, 247, 0.07), transparent 40%),
+    linear-gradient(180deg, #eff4ff 0%, #f7f9ff 48%, #f2f6ff 100%);
+}
+
+.clean-card {
+  background: #ffffff;
+  border: 1px solid rgba(203, 213, 225, 0.65);
+  box-shadow: 0 12px 32px -10px rgba(30, 41, 99, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+.clean-card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.clean-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 91, 255, 0.4);
+  box-shadow: 0 18px 38px -12px rgba(99, 91, 255, 0.16);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #eef3ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #635bff;
+}

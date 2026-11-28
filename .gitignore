@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated backend session data - do not upload
+backend/sessions/
+
+# Generated session and output files
+backend/sessions/
+outputs/
+backend/metrics.json
+
+# Local test images
+/*.jpg
+/*.jpeg
+/*.png
